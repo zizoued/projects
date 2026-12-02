@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:23:40+00:00",
+  "generated_at": "2026-12-02T12:11:31+00:00",
   "counties": [
     "Alameda",
     "Contra Costa",
@@ -105,21 +105,6 @@
     },
     {
       "source": "calopps",
-      "source_id": "calopps-20105239",
-      "title": "Library Aide",
-      "agency": "City of Daly City",
-      "location": "San Francisco/Peninsula",
-      "county": "San Mateo",
-      "url": "https://www.calopps.org/daly-city/job-20105239",
-      "salary": "$19.84",
-      "employment_type": "Temporary",
-      "closes": "",
-      "closes_date": null,
-      "posted_date": null,
-      "first_seen": "2026-10-02"
-    },
-    {
-      "source": "calopps",
       "source_id": "calopps-20153996",
       "title": "Library Page",
       "agency": "City of Daly City",
@@ -158,7 +143,7 @@
       "url": "https://www.governmentjobs.com/jobs/5552845-0/librarian-i-ii-bilingual-language-skills-preferred-open-and-promotional",
       "salary": "$89,336.00 - $121,763.20 Annually",
       "employment_type": "Full-Time",
-      "closes": "Closes in 3 days",
+      "closes": "Closes in 1 day",
       "closes_date": null,
       "posted_date": null,
       "first_seen": "2026-11-19"

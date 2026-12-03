@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:11:31+00:00",
+  "generated_at": "2026-12-03T16:12:48+00:00",
   "counties": [
     "Alameda",
     "Contra Costa",
@@ -105,6 +105,21 @@
     },
     {
       "source": "calopps",
+      "source_id": "calopps-20105239",
+      "title": "Library Aide",
+      "agency": "City of Daly City",
+      "location": "San Francisco/Peninsula",
+      "county": "San Mateo",
+      "url": "https://www.calopps.org/daly-city/job-20105239",
+      "salary": "$19.84",
+      "employment_type": "Temporary",
+      "closes": "",
+      "closes_date": null,
+      "posted_date": null,
+      "first_seen": "2026-12-03"
+    },
+    {
+      "source": "calopps",
       "source_id": "calopps-20153996",
       "title": "Library Page",
       "agency": "City of Daly City",
@@ -143,7 +158,7 @@
       "url": "https://www.governmentjobs.com/jobs/5552845-0/librarian-i-ii-bilingual-language-skills-preferred-open-and-promotional",
       "salary": "$89,336.00 - $121,763.20 Annually",
       "employment_type": "Full-Time",
-      "closes": "Closes in 1 day",
+      "closes": "Closes in 15 hours",
       "closes_date": null,
       "posted_date": null,
       "first_seen": "2026-11-19"
@@ -194,6 +209,51 @@
       "first_seen": "2026-11-16"
     },
     {
+      "source": "governmentjobs",
+      "source_id": "governmentjobs-5549592-0",
+      "title": "Library Services Manager",
+      "agency": "City of Berkeley",
+      "location": "Berkeley, CA",
+      "county": "Alameda",
+      "url": "https://www.governmentjobs.com/jobs/5549592-0/library-services-manager",
+      "salary": "$131,184.14 - $158,080.83 Annually",
+      "employment_type": "Career",
+      "closes": "Closes in 4 days",
+      "closes_date": null,
+      "posted_date": null,
+      "first_seen": "2026-11-16"
+    },
+    {
+      "source": "governmentjobs",
+      "source_id": "governmentjobs-5553279-0",
+      "title": "Library Assistant I/II - Bilingual Language Skills Preferred (Open and Promotional)",
+      "agency": "County of San Mateo",
+      "location": "County of San Mateo, CA",
+      "county": "San Mateo",
+      "url": "https://www.governmentjobs.com/jobs/5553279-0/library-assistant-i-ii-bilingual-language-skills-preferred-open-and-promotiona",
+      "salary": "$68,452.80 - $90,292.80 Annually",
+      "employment_type": "Regular",
+      "closes": "Closes in 15 hours",
+      "closes_date": null,
+      "posted_date": null,
+      "first_seen": "2026-11-19"
+    },
+    {
+      "source": "governmentjobs",
+      "source_id": "governmentjobs-4843495-0",
+      "title": "Library Assistant I/II - Bilingual Language Skills Preferred-Bookmobile Driver Services (Extra-Help)",
+      "agency": "County of San Mateo",
+      "location": "County of San Mateo, CA",
+      "county": "San Mateo",
+      "url": "https://www.governmentjobs.com/jobs/4843495-0/library-assistant-i-ii-bilingual-language-skills-preferred-bookmobile-driver-se",
+      "salary": "$29.99 - $39.56 Hourly",
+      "employment_type": "Extra Help",
+      "closes": "",
+      "closes_date": null,
+      "posted_date": null,
+      "first_seen": "2026-10-24"
+    },
+    {
       "source": "edjoin",
       "source_id": "edjoin-2188728",
       "title": "Teacher, Librarian Elementary (0.2 FTE) @ Districtwide 2026-27 SY #4015",
@@ -207,21 +267,6 @@
       "closes_date": "2026-12-05",
       "posted_date": "2026-11-20",
       "first_seen": "2026-09-22"
-    },
-    {
-      "source": "edjoin",
-      "source_id": "edjoin-2294845",
-      "title": "COLLEGE, CAREER AND MEDIA TECHNICIAN",
-      "agency": "Morgan Hill Unified School District",
-      "location": "Morgan Hill, Santa Clara County",
-      "county": "Santa Clara",
-      "url": "https://www.edjoin.org/Home/JobPosting/2294845",
-      "salary": "MHCEA Salary Range 41",
-      "employment_type": "Part Time",
-      "closes": "Closes 2026-12-03",
-      "closes_date": "2026-12-03",
-      "posted_date": "2026-11-11",
-      "first_seen": "2026-11-13"
     },
     {
       "source": "edjoin",

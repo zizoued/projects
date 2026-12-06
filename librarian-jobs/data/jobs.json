@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:40:36+00:00",
+  "generated_at": "2026-12-06T21:36:11+00:00",
   "counties": [
     "Alameda",
     "Contra Costa",
@@ -189,36 +189,6 @@
       "salary": "$90,657.00 - $139,016.00 Annually",
       "employment_type": "Full-time, Tenure-track Faculty",
       "closes": "",
-      "closes_date": null,
-      "posted_date": null,
-      "first_seen": "2026-11-16"
-    },
-    {
-      "source": "governmentjobs",
-      "source_id": "governmentjobs-5561685-0",
-      "title": "Media Specialist (Temporary)",
-      "agency": "County of Marin",
-      "location": "San Rafael, CA",
-      "county": "Marin",
-      "url": "https://www.governmentjobs.com/jobs/5561685-0/media-specialist-temporary",
-      "salary": "$51.95 - $62.81 Hourly",
-      "employment_type": "Part Time, Temporary",
-      "closes": "Closes in 6 days",
-      "closes_date": null,
-      "posted_date": null,
-      "first_seen": "2026-12-05"
-    },
-    {
-      "source": "governmentjobs",
-      "source_id": "governmentjobs-5549592-0",
-      "title": "Library Services Manager",
-      "agency": "City of Berkeley",
-      "location": "Berkeley, CA",
-      "county": "Alameda",
-      "url": "https://www.governmentjobs.com/jobs/5549592-0/library-services-manager",
-      "salary": "$131,184.14 - $158,080.83 Annually",
-      "employment_type": "Career",
-      "closes": "Closes in 2 days",
       "closes_date": null,
       "posted_date": null,
       "first_seen": "2026-11-16"

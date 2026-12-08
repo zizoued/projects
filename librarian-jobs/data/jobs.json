@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:36:11+00:00",
+  "generated_at": "2026-12-08T03:18:19+00:00",
   "counties": [
     "Alameda",
     "Contra Costa",
@@ -60,18 +60,18 @@
     },
     {
       "source": "calopps",
-      "source_id": "calopps-20762851",
-      "title": "Library Associate #26C-09",
+      "source_id": "calopps-20796919",
+      "title": "Library Aide #26C-12",
       "agency": "City of Redwood City",
       "location": "San Francisco/Peninsula",
       "county": "San Mateo",
-      "url": "https://www.calopps.org/redwood-city/job-20762851",
-      "salary": "$26.12",
+      "url": "https://www.calopps.org/redwood-city/job-20796919",
+      "salary": "$19.30",
       "employment_type": "Part-Time",
       "closes": "",
       "closes_date": null,
       "posted_date": null,
-      "first_seen": "2026-10-26"
+      "first_seen": "2026-12-08"
     },
     {
       "source": "calopps",
@@ -192,6 +192,21 @@
       "closes_date": null,
       "posted_date": null,
       "first_seen": "2026-11-16"
+    },
+    {
+      "source": "governmentjobs",
+      "source_id": "governmentjobs-5561685-0",
+      "title": "Media Specialist (Temporary)",
+      "agency": "County of Marin",
+      "location": "San Rafael, CA",
+      "county": "Marin",
+      "url": "https://www.governmentjobs.com/jobs/5561685-0/media-specialist-temporary",
+      "salary": "$51.95 - $62.81 Hourly",
+      "employment_type": "Part Time, Temporary",
+      "closes": "Closes in 4 days",
+      "closes_date": null,
+      "posted_date": null,
+      "first_seen": "2026-12-05"
     },
     {
       "source": "edjoin",

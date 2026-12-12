@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:54:28+00:00",
+  "generated_at": "2026-12-12T06:53:17+00:00",
   "counties": [
     "Alameda",
     "Contra Costa",
@@ -165,6 +165,21 @@
     },
     {
       "source": "governmentjobs",
+      "source_id": "governmentjobs-5576556-0",
+      "title": "Librarian I - Marin City",
+      "agency": "County of Marin",
+      "location": "Marin City, CA",
+      "county": "Marin",
+      "url": "https://www.governmentjobs.com/jobs/5576556-0/librarian-i-marin-city",
+      "salary": "$84,649.50 - $100,873.50 Annually",
+      "employment_type": "Full Time, Regular",
+      "closes": "Closes in 2 weeks",
+      "closes_date": null,
+      "posted_date": null,
+      "first_seen": "2026-12-12"
+    },
+    {
+      "source": "governmentjobs",
       "source_id": "governmentjobs-5491803-0",
       "title": "Part Time Librarian",
       "agency": "Peralta Community College District (CA)",
@@ -209,34 +224,19 @@
       "first_seen": "2026-11-16"
     },
     {
-      "source": "governmentjobs",
-      "source_id": "governmentjobs-5561685-0",
-      "title": "Media Specialist (Temporary)",
-      "agency": "County of Marin",
-      "location": "San Rafael, CA",
-      "county": "Marin",
-      "url": "https://www.governmentjobs.com/jobs/5561685-0/media-specialist-temporary",
-      "salary": "$51.95 - $62.81 Hourly",
-      "employment_type": "Part Time, Temporary",
-      "closes": "Closes in 1 day",
-      "closes_date": null,
-      "posted_date": null,
-      "first_seen": "2026-12-05"
-    },
-    {
-      "source": "governmentjobs",
-      "source_id": "governmentjobs-5573430-0",
-      "title": "Community Program Specialist II - San Mateo County Libraries (Extra-Help) (Limited Term)",
-      "agency": "County of San Mateo",
-      "location": "County of San Mateo, CA",
-      "county": "San Mateo",
-      "url": "https://www.governmentjobs.com/jobs/5573430-0/community-program-specialist-ii-san-mateo-county-libraries-extra-help-limite",
-      "salary": "$93,808.00 - $117,270.40 Annually",
-      "employment_type": "Extra Help",
-      "closes": "Closes in 1 week",
-      "closes_date": null,
-      "posted_date": null,
-      "first_seen": "2026-12-09"
+      "source": "edjoin",
+      "source_id": "edjoin-2188728",
+      "title": "Teacher, Librarian Elementary (0.2 FTE) @ Districtwide 2026-27 SY #4015",
+      "agency": "Mt. Diablo Unified",
+      "location": "Concord, Contra Costa County",
+      "county": "Contra Costa",
+      "url": "https://www.edjoin.org/Home/JobPosting/2188728",
+      "salary": "Prorated for days worked",
+      "employment_type": "Part Time",
+      "closes": "Closes 2026-12-26",
+      "closes_date": "2026-12-26",
+      "posted_date": "2026-12-11",
+      "first_seen": "2026-12-11"
     },
     {
       "source": "edjoin",
@@ -282,21 +282,6 @@
       "closes_date": "2027-06-08",
       "posted_date": "2026-12-08",
       "first_seen": "2026-12-09"
-    },
-    {
-      "source": "edjoin",
-      "source_id": "edjoin-2188728",
-      "title": "Teacher, Librarian Elementary (0.2 FTE) @ Districtwide 2026-27 SY #4015",
-      "agency": "Mt. Diablo Unified",
-      "location": "Concord, Contra Costa County",
-      "county": "Contra Costa",
-      "url": "https://www.edjoin.org/Home/JobPosting/2188728",
-      "salary": "Prorated for days worked",
-      "employment_type": "Part Time",
-      "closes": "Closes 2026-12-19",
-      "closes_date": "2026-12-19",
-      "posted_date": "2026-12-04",
-      "first_seen": "2026-12-11"
     },
     {
       "source": "edjoin",

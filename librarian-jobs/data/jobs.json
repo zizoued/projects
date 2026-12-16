@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:52:33+00:00",
+  "generated_at": "2026-12-16T21:59:24+00:00",
   "counties": [
     "Alameda",
     "Contra Costa",
@@ -75,6 +75,21 @@
     },
     {
       "source": "calopps",
+      "source_id": "calopps-20798949",
+      "title": "LITERACY COORDINATOR (SENIOR LIBRARY ASSISTANT \u2013 ADULT SERVICES)",
+      "agency": "City of Sunnyvale",
+      "location": "South Bay",
+      "county": "Santa Clara",
+      "url": "https://www.calopps.org/sunnyvale/job-20798949",
+      "salary": "$39.13",
+      "employment_type": "Full-Time",
+      "closes": "",
+      "closes_date": null,
+      "posted_date": null,
+      "first_seen": "2026-12-16"
+    },
+    {
+      "source": "calopps",
       "source_id": "calopps-20796919",
       "title": "Library Aide #26C-12",
       "agency": "City of Redwood City",
@@ -120,6 +135,21 @@
     },
     {
       "source": "calopps",
+      "source_id": "calopps-20105239",
+      "title": "Library Aide",
+      "agency": "City of Daly City",
+      "location": "San Francisco/Peninsula",
+      "county": "San Mateo",
+      "url": "https://www.calopps.org/daly-city/job-20105239",
+      "salary": "$19.84",
+      "employment_type": "Temporary",
+      "closes": "",
+      "closes_date": null,
+      "posted_date": null,
+      "first_seen": "2026-12-03"
+    },
+    {
+      "source": "calopps",
       "source_id": "calopps-20153996",
       "title": "Library Page",
       "agency": "City of Daly City",
@@ -143,7 +173,7 @@
       "url": "https://www.governmentjobs.com/jobs/153971-1/librarian-i-ii",
       "salary": "$87,859.00 - $117,520.00 Annually",
       "employment_type": "Full-Time",
-      "closes": "Closes in 3 days",
+      "closes": "Closes in 2 days",
       "closes_date": null,
       "posted_date": null,
       "first_seen": "2026-11-24"
@@ -218,7 +248,7 @@
       "url": "https://www.governmentjobs.com/jobs/5573430-0/community-program-specialist-ii-san-mateo-county-libraries-extra-help-limite",
       "salary": "$93,808.00 - $117,270.40 Annually",
       "employment_type": "Extra Help",
-      "closes": "Closes in 1 week",
+      "closes": "Closes in 6 days",
       "closes_date": null,
       "posted_date": null,
       "first_seen": "2026-12-09"

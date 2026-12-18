@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:48:01+00:00",
+  "generated_at": "2026-12-18T18:34:22+00:00",
   "counties": [
     "Alameda",
     "Contra Costa",
@@ -13,21 +13,6 @@
     "library media specialist"
   ],
   "jobs": [
-    {
-      "source": "calopps",
-      "source_id": "calopps-20793914",
-      "title": "Librarian I/II",
-      "agency": "City of South San Francisco",
-      "location": "San Francisco/Peninsula",
-      "county": "San Mateo",
-      "url": "https://www.calopps.org/south-san-francisco/job-20793914",
-      "salary": "$87,859.00",
-      "employment_type": "Full-Time",
-      "closes": "",
-      "closes_date": null,
-      "posted_date": null,
-      "first_seen": "2026-11-24"
-    },
     {
       "source": "calopps",
       "source_id": "calopps-20793932",
@@ -90,21 +75,6 @@
     },
     {
       "source": "calopps",
-      "source_id": "calopps-20770569",
-      "title": "As-Needed Temporary Employee (Library Technology Consultant)",
-      "agency": "City of Santa Clara",
-      "location": "South Bay",
-      "county": "Santa Clara",
-      "url": "https://www.calopps.org/santa-clara/job-20770569",
-      "salary": "$33.27",
-      "employment_type": "Part-Time",
-      "closes": "",
-      "closes_date": null,
-      "posted_date": null,
-      "first_seen": "2026-10-29"
-    },
-    {
-      "source": "calopps",
       "source_id": "calopps-20703166",
       "title": "Library Security Attendant (Hourly)",
       "agency": "City of Mountain View",
@@ -117,21 +87,6 @@
       "closes_date": null,
       "posted_date": null,
       "first_seen": "2026-08-17"
-    },
-    {
-      "source": "calopps",
-      "source_id": "calopps-20105239",
-      "title": "Library Aide",
-      "agency": "City of Daly City",
-      "location": "San Francisco/Peninsula",
-      "county": "San Mateo",
-      "url": "https://www.calopps.org/daly-city/job-20105239",
-      "salary": "$19.84",
-      "employment_type": "Temporary",
-      "closes": "",
-      "closes_date": null,
-      "posted_date": null,
-      "first_seen": "2026-12-03"
     },
     {
       "source": "calopps",
@@ -158,7 +113,7 @@
       "url": "https://www.governmentjobs.com/jobs/153971-1/librarian-i-ii",
       "salary": "$87,859.00 - $117,520.00 Annually",
       "employment_type": "Full-Time",
-      "closes": "Closes in 1 day",
+      "closes": "Closes in 13 hours",
       "closes_date": null,
       "posted_date": null,
       "first_seen": "2026-11-24"
@@ -177,6 +132,36 @@
       "closes_date": null,
       "posted_date": null,
       "first_seen": "2026-12-12"
+    },
+    {
+      "source": "governmentjobs",
+      "source_id": "governmentjobs-5576201-0",
+      "title": "Librarian II",
+      "agency": "County of Contra Costa",
+      "location": "Contra Costa County, CA",
+      "county": "Contra Costa",
+      "url": "https://www.governmentjobs.com/jobs/5576201-0/librarian-ii",
+      "salary": "$86,067.88 - $104,616.04 Annually",
+      "employment_type": "Permanent Full-Time",
+      "closes": "Closes in 1 week",
+      "closes_date": null,
+      "posted_date": null,
+      "first_seen": "2026-12-18"
+    },
+    {
+      "source": "governmentjobs",
+      "source_id": "governmentjobs-5576183-0",
+      "title": "Librarian I",
+      "agency": "County of Contra Costa",
+      "location": "Contra Costa County, CA",
+      "county": "Contra Costa",
+      "url": "https://www.governmentjobs.com/jobs/5576183-0/librarian-i",
+      "salary": "$78,243.49 - $95,105.46 Annually",
+      "employment_type": "Permanent Full-Time",
+      "closes": "Closes in 1 week",
+      "closes_date": null,
+      "posted_date": null,
+      "first_seen": "2026-12-18"
     },
     {
       "source": "governmentjobs",

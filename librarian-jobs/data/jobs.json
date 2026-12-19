@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:34:22+00:00",
+  "generated_at": "2026-12-19T18:00:47+00:00",
   "counties": [
     "Alameda",
     "Contra Costa",
@@ -90,6 +90,21 @@
     },
     {
       "source": "calopps",
+      "source_id": "calopps-20105239",
+      "title": "Library Aide",
+      "agency": "City of Daly City",
+      "location": "San Francisco/Peninsula",
+      "county": "San Mateo",
+      "url": "https://www.calopps.org/daly-city/job-20105239",
+      "salary": "$19.84",
+      "employment_type": "Temporary",
+      "closes": "",
+      "closes_date": null,
+      "posted_date": null,
+      "first_seen": "2026-12-03"
+    },
+    {
+      "source": "calopps",
       "source_id": "calopps-20153996",
       "title": "Library Page",
       "agency": "City of Daly City",
@@ -99,21 +114,6 @@
       "salary": "$17.67",
       "employment_type": "Part-Time",
       "closes": "",
-      "closes_date": null,
-      "posted_date": null,
-      "first_seen": "2026-11-24"
-    },
-    {
-      "source": "governmentjobs",
-      "source_id": "governmentjobs-153971-1",
-      "title": "Librarian I/II",
-      "agency": "City of South San Francisco",
-      "location": "South San Francisco, CA",
-      "county": "San Mateo",
-      "url": "https://www.governmentjobs.com/jobs/153971-1/librarian-i-ii",
-      "salary": "$87,859.00 - $117,520.00 Annually",
-      "employment_type": "Full-Time",
-      "closes": "Closes in 13 hours",
       "closes_date": null,
       "posted_date": null,
       "first_seen": "2026-11-24"
@@ -132,6 +132,21 @@
       "closes_date": null,
       "posted_date": null,
       "first_seen": "2026-12-12"
+    },
+    {
+      "source": "governmentjobs",
+      "source_id": "governmentjobs-5586546-0",
+      "title": "Librarian I",
+      "agency": "City of Hayward",
+      "location": "Hayward, CA",
+      "county": "Alameda",
+      "url": "https://www.governmentjobs.com/jobs/5586546-0/librarian-i",
+      "salary": "$91,312.00 - $110,843.20 Annually",
+      "employment_type": "Full-Time",
+      "closes": "Closes in 1 week",
+      "closes_date": null,
+      "posted_date": null,
+      "first_seen": "2026-12-19"
     },
     {
       "source": "governmentjobs",
@@ -218,10 +233,25 @@
       "url": "https://www.edjoin.org/Home/JobPosting/2188728",
       "salary": "Prorated for days worked",
       "employment_type": "Part Time",
+      "closes": "Closes 2027-01-02",
+      "closes_date": "2027-01-02",
+      "posted_date": "2026-12-18",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "source": "edjoin",
+      "source_id": "edjoin-2304736",
+      "title": "District Teacher Librarian (8 hours a day) January 4, 2027 - June 18, 2027",
+      "agency": "Burlingame School District",
+      "location": "Burlingame, San Mateo County",
+      "county": "San Mateo",
+      "url": "https://www.edjoin.org/Home/JobPosting/2304736",
+      "salary": "Master\u2019s Degree ($2,000), Doctoral Degree ($2,000), and National Board Certification ($1,000). In addition to salary, Burlingame School District offers excellent employee benefits, including full medical and dental coverage, and CalSTRS retirement.",
+      "employment_type": "Full Time",
       "closes": "Closes 2026-12-26",
       "closes_date": "2026-12-26",
-      "posted_date": "2026-12-11",
-      "first_seen": "2026-12-11"
+      "posted_date": "2026-12-18",
+      "first_seen": "2026-12-19"
     },
     {
       "source": "edjoin",
@@ -241,7 +271,7 @@
     {
       "source": "edjoin",
       "source_id": "edjoin-2301737",
-      "title": "Library Clerk",
+      "title": "Library Clerk - Sakamoto",
       "agency": "Oak Grove School District",
       "location": "San Jose, Santa Clara County",
       "county": "Santa Clara",

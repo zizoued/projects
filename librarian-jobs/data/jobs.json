@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:07:53+00:00",
+  "generated_at": "2026-12-23T19:45:31+00:00",
   "counties": [
     "Alameda",
     "Contra Costa",
@@ -120,21 +120,6 @@
     },
     {
       "source": "governmentjobs",
-      "source_id": "governmentjobs-5586546-0",
-      "title": "Librarian I",
-      "agency": "City of Hayward",
-      "location": "Hayward, CA",
-      "county": "Alameda",
-      "url": "https://www.governmentjobs.com/jobs/5586546-0/librarian-i",
-      "salary": "$91,312.00 - $110,843.20 Annually",
-      "employment_type": "Full-Time",
-      "closes": "Closes in 1 week",
-      "closes_date": null,
-      "posted_date": null,
-      "first_seen": "2026-12-19"
-    },
-    {
-      "source": "governmentjobs",
       "source_id": "governmentjobs-5576201-0",
       "title": "Librarian II",
       "agency": "County of Contra Costa",
@@ -143,7 +128,7 @@
       "url": "https://www.governmentjobs.com/jobs/5576201-0/librarian-ii",
       "salary": "$86,067.88 - $104,616.04 Annually",
       "employment_type": "Permanent Full-Time",
-      "closes": "Closes in 5 days",
+      "closes": "Closes in 4 days",
       "closes_date": null,
       "posted_date": null,
       "first_seen": "2026-12-18"
@@ -158,7 +143,7 @@
       "url": "https://www.governmentjobs.com/jobs/5576183-0/librarian-i",
       "salary": "$78,243.49 - $95,105.46 Annually",
       "employment_type": "Permanent Full-Time",
-      "closes": "Closes in 5 days",
+      "closes": "Closes in 4 days",
       "closes_date": null,
       "posted_date": null,
       "first_seen": "2026-12-18"
@@ -207,6 +192,36 @@
       "closes_date": null,
       "posted_date": null,
       "first_seen": "2026-11-16"
+    },
+    {
+      "source": "governmentjobs",
+      "source_id": "governmentjobs-5576091-0",
+      "title": "Library Assistant - Journey Level",
+      "agency": "County of Contra Costa",
+      "location": "Contra Costa County, CA",
+      "county": "Contra Costa",
+      "url": "https://www.governmentjobs.com/jobs/5576091-0/library-assistant-journey-level",
+      "salary": "$60,746.51 - $77,575.79 Annually",
+      "employment_type": "Permanent Full-Time",
+      "closes": "Closes in 5 days",
+      "closes_date": null,
+      "posted_date": null,
+      "first_seen": "2026-12-23"
+    },
+    {
+      "source": "governmentjobs",
+      "source_id": "governmentjobs-4843495-0",
+      "title": "Library Assistant I/II - Bilingual Language Skills Preferred-Bookmobile Driver Services (Extra-Help)",
+      "agency": "County of San Mateo",
+      "location": "County of San Mateo, CA",
+      "county": "San Mateo",
+      "url": "https://www.governmentjobs.com/jobs/4843495-0/library-assistant-i-ii-bilingual-language-skills-preferred-bookmobile-driver-se",
+      "salary": "$29.99 - $39.56 Hourly",
+      "employment_type": "Extra Help",
+      "closes": "",
+      "closes_date": null,
+      "posted_date": null,
+      "first_seen": "2026-10-24"
     },
     {
       "source": "edjoin",
